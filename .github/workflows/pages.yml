@@ -23,10 +23,18 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
+      - name: Prepare public files
+        run: |
+          mkdir -p _site/asset _site/css _site/images _site/js
+          cp index.html about.html contact.html work.html draft-demo.html _site/
+          cp asset/lekan-cv.pdf _site/asset/
+          cp css/style.css _site/css/
+          cp images/fav-icon.jpg images/naijapaws-preview.jpg images/whodeyball-preview.jpg _site/images/
+          cp js/main.js js/draft-demo.js _site/js/
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .  # Deploy everything in the repo
+          path: _site
 
       - name: Deploy to GitHub Pages
         id: deployment

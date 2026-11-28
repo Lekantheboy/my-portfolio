@@ -73,247 +73,73 @@
     ═══════════════════════════════════════ -->
     <section id="work" class="section-work" aria-labelledby="work-heading">
 
-      <!-- Page hero -->
-      <div class="home-hero">
-        <div class="hero-meta animate-fade-down">
-          <span class="meta-tag">SELECTED WORKS</span>
-        </div>
-        <h1 id="work-heading" class="hero-title">
-          <span class="hero-word" style="--i:0">Systems</span>
-          <span class="hero-word" style="--i:1">&amp;</span><br>
-          <em class="hero-word hero-em" style="--i:2">Logic</em>
-        </h1>
-        <div class="hero-sub-row animate-fade-up" style="animation-delay: 0.3s">
-          <p class="hero-sub text-body">Production systems I build and keep running — multi-tenant platforms, payment
-            integrations, and AI features that ship to real users.</p>
-        </div>
+<div class="home-hero portfolio-intro">
+        <h1 id="work-heading" class="hero-title">Selected <em>work</em></h1>
+        <p class="hero-sub text-body">What I built, the decisions behind it, and where you can try it.</p>
       </div>
+      <div class="work-projects portfolio-cases">
+<article class="portfolio-case" id="learning" aria-labelledby="learning-title">
+          <h2 id="learning-title">Learning platform</h2>
+          <p class="portfolio-role">Full stack engineering</p>
+          <p>My employer’s training platform was built for its own academy. I extended it so partner organisations could offer courses under their own branding and web addresses.</p>
+          <h3>How I built it</h3>
+          <p>I made the backend identify the organisation from the web address and scope the data it loads to that organisation. Each partner can manage its own courses and learners on a shared deployment. I built student and admin features as well.</p>
+          <div class="portfolio-links"><a href="https://app.bloomacademyafrica.com/">Visit the public learning platform <span aria-hidden="true">↗</span></a></div>
+        </article>
+<article class="portfolio-case" id="yemert" aria-labelledby="yemert-title">
+          <h2 id="yemert-title">Yemert payments</h2>
+          <p class="portfolio-role">Backend engineering (contract)</p>
+          <p>Yemert already ran a *965# service for farmers. I added bank transfer funding for their wallets and built the payout workflow and screens staff use to approve and send transfers, including batches.</p>
+          <h3>How I built it</h3>
+          <p>I stored each payout and its status so a transfer that was still processing would stay visible to staff. I also built the transaction search and reporting endpoints used by the admin portal.</p>
 
-      <div class="work-header">
-        <div class="work-header-left">
-          <p class="work-label">SELECTED WORKS 2024–2026</p>
-          <h2 class="work-title visually-hidden">Selected Systems &amp; Logic</h2>
-        </div>
+        </article>
+<article class="portfolio-case" id="accounting" aria-labelledby="accounting-title">
+          <h2 id="accounting-title">Internal accounting tools</h2>
+          <p class="portfolio-role">Full stack engineering</p>
+          <p>I built and maintained the chart of accounts, the structure the finance team uses to organise transactions. I worked with an accountant on how to group accounts, record manual entries and handle voids.</p>
+          <h3>How I built it</h3>
+          <p>One rule I worked on was how invoices map to different accounts. If the required accounts for revenue, tax or service charges haven’t been set up, the system explains what’s missing before it sends the invoice.</p>
+
+        </article>
+<article class="portfolio-case" id="whodeyball" aria-labelledby="whodeyball-title">
+          <h2 id="whodeyball-title">WhoDeyBall</h2>
+          <p class="portfolio-role">Product I started building</p>
+          <p>Getting a football match together in Abuja can mean chasing confirmations and picking teams in a group chat. I built an app where the organiser shares one link, players claim a spot, and the group can split teams randomly or let captains pick live.</p>
+          <h3>How I built it</h3>
+          <p>I worked on the session and team-draft flows, location search and the hosted rollout. In the draft, every pick carries the version the captain saw. When another pick has already changed it, the server asks the captain to refresh before making a new pick.</p>
+          <div class="portfolio-links"><a href="https://whodeyball.com/">Try WhoDeyBall <span aria-hidden="true">↗</span></a><a href="draft-demo.html">Try the draft logic with sample players <span aria-hidden="true">↗</span></a></div>
+        <figure class="portfolio-product-media">
+            <img src="images/whodeyball-preview.jpg" alt="WhoDeyBall homepage with options to find a game, plan a session, or join by link" width="1280" height="800" loading="lazy" decoding="async">
+          </figure>
+        </article>
+<article class="portfolio-case" id="naijapaws" aria-labelledby="naijapaws-title">
+          <h2 id="naijapaws-title">NaijaPaws</h2>
+          <p class="portfolio-role">Product I’m building with my team</p>
+          <p>We’re building a pet care app where owners can keep health records and vets can manage visits. I built the clinic workspace, including client and pet records, visit logging and appointment reminders.</p>
+          <h3>How I built it</h3>
+          <p>I added a check so only approved vets can manage clinics and worked on how the app schedules appointments and sends reminders. I also built guides that help owners and vets find their way through the app.</p>
+          <div class="portfolio-links"><a href="https://www.naijapaws.com.ng/">Visit NaijaPaws <span aria-hidden="true">↗</span></a></div>
+        <figure class="portfolio-product-media">
+            <img src="images/naijapaws-preview.jpg" alt="NaijaPaws homepage showing an example vaccination reminder" width="1280" height="800" loading="lazy" decoding="async">
+          </figure>
+        </article>
+<article class="portfolio-case" id="publishing" aria-labelledby="publishing-title">
+          <h2 id="publishing-title">Social media publishing</h2>
+          <p class="portfolio-role">Full stack engineering</p>
+          <p>I worked on a tool that lets agencies schedule Instagram posts. I built scheduled publishing and a check for whether a post already went out before a job tries again.</p>
+          <h3>How I built it</h3>
+          <p>I also built a check for the text on generated images. If a brand name or headline comes back wrong, the system tries once more. That puts a limit on retry costs and gives the team a clear failure to inspect.</p>
+
+        </article>
+        <section class="portfolio-case" aria-labelledby="other-sites-title">
+          <h2 id="other-sites-title">Other web projects</h2>
+          <div class="portfolio-links">
+            <a href="https://www.thespecialfoundation.org/">Special Foundation website <span aria-hidden="true">↗</span></a>
+            <a href="https://bloomdigitmedia.com/">Digital agency website <span aria-hidden="true">↗</span></a>
+          </div>
+        </section>
       </div>
-
-      <!-- Work projects -->
-      <div class="work-projects">
-
-        <!-- Row 1: Large left image + right text (Bloom Academy LMS — FEATURED) -->
-        <article class="work-project work-project--row-hero reveal" aria-labelledby="wp0-title">
-          <div class="work-project-image">
-            <img src="images/bloom_academy.png" alt="Bloom Academy LMS" loading="eager" class="img-bw">
-          </div>
-          <div class="work-project-details">
-            <div class="work-project-meta">
-              <span class="wp-tag wp-tag--live">● LIVE</span>
-              <span class="wp-tag">FULLSTACK</span>
-              <span class="wp-tag">REACT</span>
-              <span class="wp-tag">NODE.JS</span>
-            </div>
-            <h3 id="wp0-title" class="wp-title">Bloom Academy LMS</h3>
-            <p class="wp-desc text-body">A full multi-tenant Learning Management System built entirely solo — from
-              architecture to deployment. Supports multiple institutions each with their own branding, courses,
-              instructors, and students. Features include course builder, assessment engine, certification, payment
-              integration, and discussion forums.</p>
-            <div class="wp-sub-details">
-              <div>
-                <p class="wp-sub-label">PLATFORM</p>
-                <p class="wp-sub-value">React / Node.js / MySQL</p>
-              </div>
-              <div>
-                <p class="wp-sub-label">DOMAIN</p>
-                <p class="wp-sub-value">EdTech / SaaS</p>
-              </div>
-              <div>
-                <p class="wp-sub-label">BUILT BY</p>
-                <p class="wp-sub-value">Solo — Full Stack</p>
-              </div>
-            </div>
-            <a href="https://app.bloomacademyafrica.com" target="_blank" rel="noopener noreferrer" class="wp-link">VIEW
-              LIVE PRODUCT →</a>
-          </div>
-        </article>
-
-        <!-- Row 2: Small image top-right, text left + below (Special Foundation) -->
-        <article class="work-project work-project--row-offset reveal" aria-labelledby="wp1-title">
-          <div class="work-project-details">
-            <div class="work-project-meta">
-              <span class="wp-tag">FULLSTACK</span>
-              <span class="wp-tag">LARAVEL</span>
-              <span class="wp-tag">REACT</span>
-            </div>
-            <h3 id="wp1-title" class="wp-title">Special Foundation</h3>
-            <p class="wp-desc text-body">A foundation platform empowering young African leaders through education and
-              leadership opportunities. Features admin authentication, dynamic content management, analytics dashboard,
-              and a full event management system.</p>
-            <div class="wp-sub-details">
-              <div>
-                <p class="wp-sub-label">PLATFORM</p>
-                <p class="wp-sub-value">Laravel / PHP</p>
-              </div>
-              <div>
-                <p class="wp-sub-label">DOMAIN</p>
-                <p class="wp-sub-value">Education / NGO</p>
-              </div>
-            </div>
-            <a href="https://thespecialfoundation.org" target="_blank" rel="noopener noreferrer" class="wp-link">SOURCE
-              WORK →</a>
-          </div>
-          <div class="work-project-image">
-            <img src="images/Screenshot1.png" alt="Special Foundation platform" loading="lazy" class="img-bw">
-          </div>
-        </article>
-
-        <!-- Row 3: Featured hero full-width (Billing.ad) -->
-        <article class="work-project work-project--row-featured reveal" aria-labelledby="wp2-title">
-          <div class="work-project-image">
-            <img src="images/billing.png" alt="Billing.ad financial platform" loading="lazy" class="img-bw">
-            <div class="work-featured-overlay">
-              <div class="work-project-meta">
-                <span class="wp-tag wp-tag--light">FULLSTACK</span>
-                <span class="wp-tag wp-tag--light">REACT</span>
-                <span class="wp-tag wp-tag--light">NODE.JS</span>
-              </div>
-              <h3 id="wp2-title" class="wp-title">Billing.ad</h3>
-              <p class="wp-desc text-body">A comprehensive financial platform for secure money management, payments, and
-                currency conversion. Built with multi-auth, Google OAuth, Flutterwave, 2FA.</p>
-              <a href="#" class="wp-link">IN DEVELOPMENT →</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Row 4: Two-column side-by-side (Bloom Digit + SharePadi) -->
-        <div class="work-project work-project--row-pair reveal">
-          <article aria-labelledby="wp3-title" class="work-pair-item">
-            <div class="work-project-image">
-              <img src="images/bloom.png" alt="Bloom Digital Media website" loading="lazy" class="img-bw">
-            </div>
-            <div class="work-project-details">
-              <div class="work-project-meta">
-                <span class="wp-tag">FRONTEND</span>
-                <span class="wp-tag">JAVASCRIPT</span>
-              </div>
-              <h3 id="wp3-title" class="wp-title">Bloom Digital Media</h3>
-              <p class="wp-desc text-body">The official digital presence for one of Nigeria's leading advertising
-                agencies. Includes appointment booking, newsletter integration, and a full email notification system.
-              </p>
-              <a href="https://bloomdigitmedia.com" target="_blank" rel="noopener noreferrer" class="wp-link">SOURCE
-                WORK →</a>
-            </div>
-          </article>
-          <article aria-labelledby="wp4-title" class="work-pair-item">
-            <div class="work-project-image">
-              <img src="images/Screenshot4.png" alt="SharePadi platform" loading="lazy" class="img-bw">
-            </div>
-            <div class="work-project-details">
-              <div class="work-project-meta">
-                <span class="wp-tag">FRONTEND</span>
-                <span class="wp-tag">TAILWIND</span>
-              </div>
-              <h3 id="wp4-title" class="wp-title">SharePadi</h3>
-              <p class="wp-desc text-body">An affordable advertising solution for marketing campaigns, making
-                professional promotion accessible to Nigerian businesses of all sizes.</p>
-              <a href="https://Sharepadi.bloomdigitmedia.com" target="_blank" rel="noopener noreferrer"
-                class="wp-link">SOURCE WORK →</a>
-            </div>
-          </article>
-
-        <!-- Recent work: platforms I build and maintain at Bloom Digital Media -->
-        <article class="work-project work-project--row-offset reveal" style="grid-template-columns: 1fr;" aria-labelledby="wp-ai-title">
-          <div class="work-project-details">
-            <div class="work-project-meta">
-              <span class="wp-tag">AI</span>
-              <span class="wp-tag">NEXT.JS</span>
-              <span class="wp-tag">NODE.JS</span>
-              <span class="wp-tag">POSTGRESQL</span>
-            </div>
-            <h3 id="wp-ai-title" class="wp-title">Social Media Automation Platform</h3>
-            <p class="wp-desc text-body">Lead engineer on a multi-tenant scheduling and publishing platform for
-              agencies. I scaffolded both the Next.js dashboard and the Node/Express API, isolated tenants at the
-              database level with PostgreSQL row-level security, and built scheduled publishing to Instagram with
-              idempotency guards and automatic token refresh. I also built its AI layer: captions and branded imagery
-              generated through a provider-agnostic gateway, with cost and failures recorded per request and an
-              automated check that verifies generated output before anyone sees it.</p>
-            <div class="wp-sub-details">
-              <div>
-                <p class="wp-sub-label">PLATFORM</p>
-                <p class="wp-sub-value">Next.js / Express / Prisma / BullMQ</p>
-              </div>
-              <div>
-                <p class="wp-sub-label">DOMAIN</p>
-                <p class="wp-sub-value">MarTech / SaaS</p>
-              </div>
-              <div>
-                <p class="wp-sub-label">ROLE</p>
-                <p class="wp-sub-value">Lead Engineer</p>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <article class="work-project work-project--row-offset reveal" style="grid-template-columns: 1fr;" aria-labelledby="wp-ems-title">
-          <div class="work-project-details">
-            <div class="work-project-meta">
-              <span class="wp-tag">FULLSTACK</span>
-              <span class="wp-tag">NEXT.JS</span>
-              <span class="wp-tag">PRISMA</span>
-            </div>
-            <h3 id="wp-ems-title" class="wp-title">Enterprise Management System — Accounting</h3>
-            <p class="wp-desc text-body">I own the chart-of-accounts module of an internal enterprise platform:
-              hierarchical accounts, sub-account types, pooled accounts, manual journal entries and void handling,
-              built and refined under accountant review. I also delivered the recruitment/ATS and knowledge base
-              modules, including a rich-text authoring pipeline and real-time notifications over Socket.io.</p>
-            <div class="wp-sub-details">
-              <div>
-                <p class="wp-sub-label">PLATFORM</p>
-                <p class="wp-sub-value">Next.js / Express / PostgreSQL</p>
-              </div>
-              <div>
-                <p class="wp-sub-label">DOMAIN</p>
-                <p class="wp-sub-value">Enterprise / Internal Tools</p>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <article class="work-project work-project--row-offset reveal" style="grid-template-columns: 1fr;" aria-labelledby="wp-ussd-title">
-          <div class="work-project-details">
-            <div class="work-project-meta">
-              <span class="wp-tag">FINTECH</span>
-              <span class="wp-tag">TYPESCRIPT</span>
-              <span class="wp-tag">POSTGRESQL</span>
-            </div>
-            <h3 id="wp-ussd-title" class="wp-title">USSD Payments Platform</h3>
-            <p class="wp-desc text-body">Backend engineer on a USSD service giving smallholder farmers crop insurance
-              and payments from basic feature phones — no smartphone, no internet. I built the disbursement service end
-              to end: data model, REST API, OTP-authorised payouts, provider reconciliation and bulk disbursement, with
-              the matching admin interface. I integrated dedicated virtual accounts so farmers could fund wallets by
-              bank transfer straight from the USSD menu, and shipped telemetry endpoints for user, policy and revenue
-              reporting.</p>
-            <div class="wp-sub-details">
-              <div>
-                <p class="wp-sub-label">PLATFORM</p>
-                <p class="wp-sub-value">Node.js / TypeScript / Prisma / Redis</p>
-              </div>
-              <div>
-                <p class="wp-sub-label">DOMAIN</p>
-                <p class="wp-sub-value">Fintech / Agriculture</p>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        </div>
-
-      </div>
-
-      <!-- Work quote -->
-      <blockquote class="work-quote reveal">
-        <p>"Complexity is the enemy of reliability. The best systems are those that vanish into their own efficiency."
-        </p>
-      </blockquote>
-
     </section>
   </main>
 

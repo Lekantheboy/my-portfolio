@@ -69,180 +69,25 @@
     <section id="about" class="section-about" aria-labelledby="about-heading">
 
       <!-- Page hero -->
-      <div class="home-hero">
-        <div class="hero-meta animate-fade-down">
-          <span class="meta-tag">ABOUT ME</span>
-        </div>
-        <h1 id="about-heading" class="hero-title">
-          <span class="hero-word" style="--i:0">Crafting</span>
-          <span class="hero-word" style="--i:1">complete</span><br>
-          <span class="hero-word" style="--i:2">web</span>
-          <span class="hero-word" style="--i:3">systems</span>
-          <span class="hero-word" style="--i:4">with</span><br>
-          <em class="hero-word hero-em" style="--i:5">architectural intent.</em>
-        </h1>
+<div class="home-hero portfolio-intro">
+        <h1 id="about-heading" class="hero-title">About <em>me</em></h1>
+        <p class="hero-sub text-body">I’m Emmanuel Olusanu. Most people call me Lekan. I’m a software engineer based in Abuja.</p>
       </div>
-
-      <!-- About Hero -->
-      <div class="about-hero">
-        <div class="about-hero-text">
-          <h2 class="about-title visually-hidden">Crafting complete web systems with architectural intent.</h2>
-          <p class="about-body">
-            I am a full-stack developer and interface builder based in Abuja, Nigeria. I build high-performance web
-            applications at the intersection of clean backend logic and fluid frontend aesthetics — prioritising
-            clarity, speed, and structural integrity in every system I ship.
-          </p>
-        </div>
-        <div class="about-hero-image">
-          <img src="images/arc.png" alt="Architecture cityscape — Lekan's portfolio" loading="lazy" width="480"
-            height="560">
-        </div>
+      <div class="work-projects portfolio-cases">
+        <section class="portfolio-case" aria-labelledby="approach">
+          <h2 id="approach">How I work</h2>
+          <p>I like following a feature all the way through, from what someone needs on a screen to what the system needs to store or send.</p>
+          <p>At an earlier job, PDF lessons looked fine on a laptop but were hard to read on a phone. I added an option to open a lesson full screen in the phone’s viewer so students could zoom and read it comfortably.</p>
+        </section>
+        <section class="portfolio-case" aria-labelledby="building">
+          <h2 id="building">What I’m building</h2>
+          <p>I like taking an idea far enough to see how people would actually use it. That’s how I got into organising football sessions with <a href="work.html#whodeyball">WhoDeyBall</a> and working with my team on clinic workflows for <a href="work.html#naijapaws">NaijaPaws</a>.</p>
+        </section>
+        <section class="portfolio-case" aria-labelledby="tools">
+          <h2 id="tools">Tools I work with</h2>
+          <p>TypeScript, React, Next.js, Node.js, Laravel, PostgreSQL and MySQL.</p>
+        </section>
       </div>
-
-      <!-- Core Competencies -->
-      <div class="competencies">
-        <h3 class="competencies-heading">Core Competencies</h3>
-        <div class="competencies-grid">
-
-          <div class="competency reveal">
-            <p class="competency-number">01 / FRONTEND</p>
-            <h4 class="competency-title">The Interface</h4>
-            <p class="competency-desc">Building reactive, performant interfaces that respect the user's focus. Expertise
-              in advanced React patterns, state orchestration, and fluid typography.</p>
-            <ul class="competency-list" role="list">
-              <li>→ React / Next.js</li>
-              <li>→ Tailwind / CSS</li>
-              <li>→ Framer Motion</li>
-              <li>→ Media / Types</li>
-            </ul>
-          </div>
-
-          <div class="competency reveal">
-            <p class="competency-number">02 / BACKEND</p>
-            <h4 class="competency-title">The Engine</h4>
-            <p class="competency-desc">Developing robust APIs and scalable server-side systems. Focused on type-safety,
-              efficient data modelling, and seamless integration layers.</p>
-            <ul class="competency-list" role="list">
-              <li>→ Node.js / TypeScript</li>
-              <li>→ Laravel / PHP</li>
-              <li>→ MySQL / PostgreSQL</li>
-              <li>→ RESTful APIs</li>
-            </ul>
-          </div>
-
-          <div class="competency reveal">
-            <p class="competency-number">03 / TOOLING</p>
-            <h4 class="competency-title">The Foundation</h4>
-            <p class="competency-desc">Provisioning resilient development environments and streamlined workflows,
-              ensuring stability from local development to production deployment.</p>
-            <ul class="competency-list" role="list">
-              <li>→ Git / GitHub</li>
-              <li>→ NGINX / PM2</li>
-              <li>→ GitHub Actions</li>
-              <li>→ Postman / Testing</li>
-            </ul>
-          </div>
-
-        </div>
-      </div>
-
-      <!-- Philosophy -->
-      <div class="philosophy reveal">
-        <h3 class="philosophy-title">How I Work</h3>
-        <blockquote class="philosophy-quote">
-          "Students kept reporting that scrolling was <em class="green">broken</em> on course documents. It wasn't a
-          scroll bug — an A4 page was being squeezed into <strong>256 pixels</strong> on a phone. I stopped fighting the
-          frame and handed the file to <strong>the device's own viewer</strong>. The reports stopped."
-        </blockquote>
-        <div class="philosophy-cols">
-          <div>
-            <p class="philosophy-col-label">DIAGNOSIS</p>
-            <p class="philosophy-col-text">Reproduce it under real conditions, not a desktop simulator. Most of the
-              bugs I have chased were a different problem from the one being reported, and the difference only showed up
-              on an actual device.</p>
-          </div>
-          <div>
-            <p class="philosophy-col-label">REPAIR</p>
-            <p class="philosophy-col-text">Fix the cause where it belongs, then write down why. Undocumented work is
-              unfinished work — the next person, or me in six months, should not have to rediscover the reasoning.</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Modern Tooling -->
-      <div class="tooling reveal">
-        <div class="tooling-header">
-          <h3 class="tooling-title">Modern Tooling</h3>
-          <p class="tooling-sub">SELECTED INSTRUMENTS FOR DAILY CRAFT</p>
-        </div>
-        <div class="tooling-grid" role="list">
-
-          <div class="tool" role="listitem">
-            <div class="tool-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                <rect x="3" y="3" width="18" height="18" rx="2" />
-                <path d="M9 12l2 2 4-4" />
-              </svg>
-            </div>
-            <p class="tool-category">ENVIRONMENT</p>
-            <p class="tool-name">VS Code</p>
-          </div>
-
-          <div class="tool" role="listitem">
-            <div class="tool-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                <circle cx="12" cy="12" r="9" />
-                <path d="M12 3v9l4 4" />
-              </svg>
-            </div>
-            <p class="tool-category">DEPLOY</p>
-            <p class="tool-name">NGINX / PM2</p>
-          </div>
-
-          <div class="tool" role="listitem">
-            <div class="tool-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
-              </svg>
-            </div>
-            <p class="tool-category">DESIGN</p>
-            <p class="tool-name">Figma</p>
-          </div>
-
-          <div class="tool" role="listitem">
-            <div class="tool-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                <circle cx="12" cy="12" r="3" />
-                <path d="M19.07 4.93A10 10 0 0 0 4.93 19.07M4.93 4.93a10 10 0 0 0 14.14 14.14" />
-              </svg>
-            </div>
-            <p class="tool-category">VERSION</p>
-            <p class="tool-name">Git / GitHub</p>
-          </div>
-
-          <div class="tool" role="listitem">
-            <div class="tool-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
-              </svg>
-            </div>
-            <p class="tool-category">QUERY</p>
-            <p class="tool-name">Postman</p>
-          </div>
-
-          <div class="tool" role="listitem">
-            <div class="tool-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
-              </svg>
-            </div>
-            <p class="tool-category">TESTING</p>
-            <p class="tool-name">Playwright</p>
-          </div>
-
-        </div>
-      </div>
-
     </section>
   </main>
 

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WhoDeyBall draft demo | Lekan</title>
+  <meta name="description"
+    content="Selected projects and systems built by Lekan — full-stack web developer based in Abuja, Nigeria.">
+  <link rel="icon" href="images/fav-icon.jpg" type="image/jpeg">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Bricolage+Grotesque:opsz,wght@12..96,300;400;500;600&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="site-nav" id="site-nav" role="banner">
+    <nav class="nav-inner" aria-label="Main navigation">
+      <a href="index.html" class="nav-logo" aria-label="Lekan — home">Lekan</a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="work.html" class="nav-link is-active" id="nav-work">WORK</a></li>
+        <li><a href="about.html" class="nav-link" id="nav-about">ABOUT</a></li>
+        <li><a href="contact.html" class="nav-link" id="nav-contact">CONTACT</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <a href="contact.html" class="nav-availability" aria-label="Currently available for projects">
+          <span class="availability-dot" aria-hidden="true"></span>
+          OPEN TO NEW ROLES
+        </a>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+            aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z" />
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+            aria-hidden="true">
+            <circle cx="12" cy="12" r="5" />
+            <path stroke-linecap="round"
+              d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+          </svg>
+        </button>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false"
+          aria-controls="mobile-menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <ul role="list">
+        <li><a href="work.html" class="mobile-link">WORK</a></li>
+        <li><a href="about.html" class="mobile-link">ABOUT</a></li>
+        <li><a href="contact.html" class="mobile-link">CONTACT</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="section-work" aria-labelledby="demo-title">
+      <div class="home-hero portfolio-intro">
+        <h1 id="demo-title" class="hero-title">Two captains, <em>one draft.</em></h1>
+        <p class="hero-sub text-body">A small browser demo of the version check used in WhoDeyBall, with sample players and no sign-in.</p>
+      </div>
+      <div class="work-projects portfolio-cases">
+        <section class="portfolio-case">
+          <h2>Try two picks</h2>
+          <p>Both captains start on draft version 1. Make a pick with Captain A, then try a pick with Captain B. Refresh Captain B’s view before trying again.</p>
+          <p id="draft-summary"></p>
+          <div class="portfolio-cards draft-captains">
+            <article class="portfolio-card">
+              <h3>Captain A</h3>
+              <p id="version-a"></p>
+              <label for="player-a">Player</label>
+              <select id="player-a"><option>Ada</option><option>Sam</option><option>Tobi</option></select>
+              <div class="draft-actions"><button type="button" id="pick-a">Pick player</button><button type="button" id="refresh-a">Refresh view</button></div>
+            </article>
+            <article class="portfolio-card">
+              <h3>Captain B</h3>
+              <p id="version-b"></p>
+              <label for="player-b">Player</label>
+              <select id="player-b"><option>Sam</option><option>Ada</option><option>Tobi</option></select>
+              <div class="draft-actions"><button type="button" id="pick-b">Pick player</button><button type="button" id="refresh-b">Refresh view</button></div>
+            </article>
+          </div>
+          <p id="draft-status" role="status" aria-live="polite"></p>
+          <div class="portfolio-links"><a href="work.html#whodeyball">Back to WhoDeyBall</a><a href="js/draft-demo.js">Read the demo code</a></div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <span class="footer-logo">Lekan</span>
+    <p class="footer-copy">© 2026 Emmanuel Olusanu. Built with love.</p>
+    <div class="footer-socials" aria-label="Social media links">
+      <a href="https://www.linkedin.com/in/emmanuel-olusanu-511a74221" target="_blank" rel="noopener noreferrer"
+        aria-label="LinkedIn">LI</a>
+      <a href="https://github.com/Lekantheboy" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GH</a>
+      <a href="https://www.instagram.com/lekantheboy" target="_blank" rel="noopener noreferrer"
+        aria-label="Instagram">IG</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/draft-demo.js" defer></script>
+</body>
+
+</html>

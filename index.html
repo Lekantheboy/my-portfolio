@@ -81,120 +81,16 @@
   <main>
     <section id="home" class="section-home" aria-labelledby="home-heading">
 
-      <div class="home-hero">
-        <div class="hero-meta animate-fade-down">
-          <span class="meta-tag">BASED IN ABUJA, NG</span>
-          <span class="meta-tag">FULL-STACK ENGINEER</span>
-        </div>
-
-        <h1 id="home-heading" class="hero-title">
-          <span class="hero-word" style="--i:0">Building</span>
-          <span class="hero-word" style="--i:1">complete</span><br>
-          <span class="hero-word" style="--i:2">web</span>
-          <span class="hero-word" style="--i:3">experiences,</span><br>
-          <em class="hero-word hero-em" style="--i:4">front to back.</em>
-        </h1>
-
-        <div class="hero-sub-row animate-fade-up" style="animation-delay: 0.5s">
-          <p class="hero-sub text-body">
-            Full-stack developer passionate about crafting secure, scalable web applications — from intuitive user
-            interfaces to robust backend systems.
-          </p>
-          <p class="hero-scroll" aria-hidden="true">SCROLL TO EXPLORE ↓</p>
-        </div>
+<div class="home-hero portfolio-intro">
+        <h1 id="home-heading" class="hero-title">Hi, I’m <em>Lekan.</em></h1>
+        <p class="hero-sub text-body">I’m a full stack software engineer in Abuja. I build web apps, from the screens people use to the services behind them.</p>
       </div>
-
-      <!-- Marquee strip -->
-      <div class="marquee-strip" aria-hidden="true">
-        <div class="marquee-track">
-          <span>FULL-STACK</span><span class="marquee-dot">·</span>
-          <span>REACT</span><span class="marquee-dot">·</span>
-          <span>NODE.JS</span><span class="marquee-dot">·</span>
-          <span>POSTGRESQL</span><span class="marquee-dot">·</span>
-          <span>LARAVEL</span><span class="marquee-dot">·</span>
-          <span>TYPESCRIPT</span><span class="marquee-dot">·</span>
-          <span>UI DESIGN</span><span class="marquee-dot">·</span>
-          <span>API ARCHITECTURE</span><span class="marquee-dot">·</span>
-          <!-- duplicate for seamless loop -->
-          <span>FULL-STACK</span><span class="marquee-dot">·</span>
-          <span>REACT</span><span class="marquee-dot">·</span>
-          <span>NODE.JS</span><span class="marquee-dot">·</span>
-          <span>POSTGRESQL</span><span class="marquee-dot">·</span>
-          <span>LARAVEL</span><span class="marquee-dot">·</span>
-          <span>TYPESCRIPT</span><span class="marquee-dot">·</span>
-          <span>UI DESIGN</span><span class="marquee-dot">·</span>
-          <span>API ARCHITECTURE</span><span class="marquee-dot">·</span>
-        </div>
-      </div>
-
-      <!-- Selected Projects -->
-      <div class="projects-section">
-        <div class="projects-header">
-          <h2 class="projects-label">Selected Projects</h2>
-          <span class="projects-year">2024 – 2026</span>
-        </div>
-
-        <div class="projects-grid" role="list">
-
-          <!-- Card 1 — left (larger, starts at top) -->
-          <article class="project-card project-card--col-left reveal" role="listitem">
-            <a href="https://app.bloomacademyafrica.com" target="_blank" rel="noopener noreferrer"
-              class="project-card-link" aria-label="View Bloom Academy LMS project">
-              <div class="project-card-image-wrap">
-                <img src="images/bloom_academy.png" alt="Bloom Academy LMS platform" loading="eager" class="img-bw">
-                <span class="project-card-arrow" aria-hidden="true">↗</span>
-              </div>
-            </a>
-            <div class="project-card-info">
-              <div class="project-card-badge">LIVE</div>
-              <h3 class="project-card-name">Bloom Academy LMS</h3>
-              <div class="project-card-tags">
-                <span>REACT</span>
-                <span>NODE.JS</span>
-                <span>POSTGRESQL</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Card 2 — right (offset down) -->
-          <article class="project-card project-card--col-right reveal" role="listitem">
-            <a href="https://thespecialfoundation.org" target="_blank" rel="noopener noreferrer"
-              class="project-card-link" aria-label="View Special Foundation project">
-              <div class="project-card-image-wrap">
-                <img src="images/Screenshot1.png" alt="Special Foundation website" loading="lazy" class="img-bw">
-                <span class="project-card-arrow" aria-hidden="true">↗</span>
-              </div>
-            </a>
-            <div class="project-card-info">
-              <h3 class="project-card-name">Special Foundation</h3>
-              <div class="project-card-tags">
-                <span>LARAVEL</span>
-                <span>JAVASCRIPT</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Card 3 — left (below card 1) -->
-          <article class="project-card project-card--col-left reveal" role="listitem">
-            <a href="https://bloomdigitmedia.com" target="_blank" rel="noopener noreferrer" class="project-card-link"
-              aria-label="View Bloom Digit Media project">
-              <div class="project-card-image-wrap">
-                <img src="images/bloom.png" alt="Bloom Digit Media agency" loading="lazy" class="img-bw">
-                <span class="project-card-arrow" aria-hidden="true">↗</span>
-              </div>
-            </a>
-            <div class="project-card-info">
-              <h3 class="project-card-name">Bloom Digital Media</h3>
-              <div class="project-card-tags">
-                <span>HTML/CSS</span>
-                <span>JAVASCRIPT</span>
-              </div>
-            </div>
-          </article>
-
-        </div>
-      </div>
-
+      <section class="work-projects portfolio-summary" aria-labelledby="featured-heading">
+        <h2 id="featured-heading">Selected work</h2>
+        <div class="portfolio-cards"><article class="portfolio-card"><h3><a href="work.html#learning">Learning platform <span aria-hidden="true">↗</span></a></h3><p>I extended my employer’s learning platform so partner organisations could run their own branded course sites.</p></article><article class="portfolio-card"><h3><a href="work.html#yemert">Payments for farmers <span aria-hidden="true">↗</span></a></h3><p>I added bank transfer funding and built staff payout tools for Yemert’s existing *965# service.</p></article><article class="portfolio-card"><h3><a href="work.html#accounting">Internal accounting tools <span aria-hidden="true">↗</span></a></h3><p>I built tools for organising accounts and managing journal entries, working through the rules with an accountant.</p></article></div>
+        <h2 class="portfolio-product-heading">Products I’m building</h2>
+        <div class="portfolio-cards"><article class="portfolio-card"><h3><a href="work.html#whodeyball">WhoDeyBall <span aria-hidden="true">↗</span></a></h3><p>I started building a way for Abuja football groups to organise a match and pick teams from one link.</p></article><article class="portfolio-card"><h3><a href="work.html#naijapaws">NaijaPaws <span aria-hidden="true">↗</span></a></h3><p>I built clinic workflows and appointment reminders on a pet care product we’re building as a team.</p></article></div>
+      </section>
       <!-- Home CTA -->
       <div class="home-cta reveal">
         <p class="home-cta-label">GET IN TOUCH</p>
