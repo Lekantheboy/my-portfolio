@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WhoDeyBall | Lekan</title>
+  <meta name="description"
+    content="How I built and deployed WhoDeyBall, an app for getting a football match together.">
+  <link rel="icon" href="images/fav-icon.jpg" type="image/jpeg">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Bricolage+Grotesque:opsz,wght@12..96,300;400;500;600&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="site-nav" id="site-nav" role="banner">
+    <nav class="nav-inner" aria-label="Main navigation">
+      <a href="index.html" class="nav-logo" aria-label="Lekan — home">Lekan</a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="work.html" class="nav-link is-active" id="nav-work">WORK</a></li>
+        <li><a href="about.html" class="nav-link" id="nav-about">ABOUT</a></li>
+        <li><a href="contact.html" class="nav-link" id="nav-contact">CONTACT</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <a href="contact.html" class="nav-availability" aria-label="Currently available for projects">
+          <span class="availability-dot" aria-hidden="true"></span>
+          OPEN TO NEW ROLES
+        </a>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+            aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z" />
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+            aria-hidden="true">
+            <circle cx="12" cy="12" r="5" />
+            <path stroke-linecap="round"
+              d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+          </svg>
+        </button>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false"
+          aria-controls="mobile-menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <ul role="list">
+        <li><a href="work.html" class="mobile-link">WORK</a></li>
+        <li><a href="about.html" class="mobile-link">ABOUT</a></li>
+        <li><a href="contact.html" class="mobile-link">CONTACT</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="section-work" aria-labelledby="case-title">
+      <div class="home-hero portfolio-intro">
+        <h1 id="case-title" class="hero-title">WhoDey<em>Ball</em></h1>
+        <p class="hero-sub text-body">I built a way for football groups to collect players and pick teams before their time on the pitch starts.</p>
+        <div class="portfolio-links">
+          <a class="portfolio-primary" href="draft-demo.html">Try the interactive draft demo</a>
+          <a href="https://whodeyball.com/">Visit the live app</a>
+        </div>
+      </div>
+      <div class="work-projects portfolio-cases">
+        <section class="portfolio-case" aria-labelledby="product">
+          <h2 id="product">Get the teams sorted before kick-off</h2>
+          <p>When my group gets together to play, we often have more than two teams. Captains pick players one at a time, and that can eat into turf time we’ve already paid for. I wanted the picks to feel like what we do at the pitch, with a way to get them done before everyone arrives.</p>
+          <p>An organiser shares one link. Players can claim a spot as guests, and the organiser can wait for the headcount before settling on the format. Groups can split teams at random or let captains take turns. I also added a map pin as a fallback when a venue is hard to find by name.</p>
+          <figure class="portfolio-product-media">
+            <img src="images/whodeyball-preview.jpg" width="1280" height="800" alt="WhoDeyBall’s home page with options to find, plan or join a game" loading="lazy" decoding="async">
+          </figure>
+        </section>
+        <section class="portfolio-case" aria-labelledby="request-path">
+          <h2 id="request-path">How a request moves through the app</h2>
+          <ol class="case-request-path" aria-label="Request path from browser to database">
+            <li><strong>Browser</strong><span>Loads the app and sends requests to its own origin</span></li>
+            <li><strong>Cloudflare Pages</strong><span>Serves static files and forwards API requests</span></li>
+            <li><strong>Supabase Edge API</strong><span>Checks identity and applies the rules for each action</span></li>
+            <li><strong>Postgres</strong><span>Stores sessions, players and picks</span></li>
+          </ol>
+          <p>I started on a Node and MariaDB setup and moved the hosted app to Cloudflare Pages and Supabase. Only API routes use the proxy. Keeping the browser on one origin let me reuse the guest and account cookies, and keeping Postgres behind the API gave the server one place to enforce who can read a session or make a change.</p>
+        </section>
+        <section class="portfolio-case" aria-labelledby="correctness">
+          <h2 id="correctness">Two screens can disagree. The draft can’t.</h2>
+          <p>Each pick carries the draft version the captain saw. The server locks the draft inside a database transaction, checks the version and whose turn it is, then writes the pick and advances the draft together. If that screen was out of date, the server rejects the action and the player refreshes before trying again.</p>
+          <p>The interactive sample uses fictional players to show the version check. The actual app also checks turn order and player eligibility on the server.</p>
+          <div class="portfolio-links"><a class="portfolio-primary" href="draft-demo.html">Try two picks yourself</a></div>
+        </section>
+        <section class="portfolio-case" aria-labelledby="performance">
+          <h2 id="performance">Make the repeated reads cheaper</h2>
+          <p>The first local load run hit timeouts with 60 viewers. Many requests were people checking a draft that hadn’t changed. I combined the version and access checks into one database query for those reads. If the version has changed, the API still fetches a consistent view of the session. The app also adjusts polling based on whether the page is visible.</p>
+          <p>Location search follows the same idea. I added a catalogue of public places in Abuja so a known pitch or landmark can come back without an external map lookup. For places the catalogue misses, the app can search externally or let the organiser drop a pin.</p>
+        </section>
+        <section class="portfolio-case" aria-labelledby="growth">
+          <h2 id="growth">What I’d change as usage grows</h2>
+          <p>I used the Cloudflare and Supabase free tiers to get the app in players’ hands without operating a dedicated server. Static files and match activity have different costs. Every draft poll passes through both hosted functions, so simultaneous viewers can run up request counts even when nobody is picking.</p>
+          <p>I’d look at request counts, API latency and database load during busy match windows before changing the setup. If polling is the pressure point, I’d test pushing draft updates to connected viewers. If the API outgrows the function runtime, I’d move it to a dedicated Node service and keep the frontend and database in place. I’d validate either change with a hosted load test before calling it an upgrade.</p>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <span class="footer-logo">Lekan</span>
+    <p class="footer-copy">© 2026 Emmanuel Olusanu. Built with love.</p>
+    <div class="footer-socials" aria-label="Social media links">
+      <a href="https://www.linkedin.com/in/emmanuel-olusanu-511a74221" target="_blank" rel="noopener noreferrer"
+        aria-label="LinkedIn">LI</a>
+      <a href="https://github.com/Lekantheboy" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GH</a>
+      <a href="https://www.instagram.com/lekantheboy" target="_blank" rel="noopener noreferrer"
+        aria-label="Instagram">IG</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+
+</html>

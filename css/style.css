@@ -1932,3 +1932,23 @@ section {
   border: 1px solid var(--clr-border);
   border-radius: .5rem;
 }
+
+.portfolio-links { align-items: center; }
+.portfolio-case a.portfolio-primary, .portfolio-intro a.portfolio-primary {
+  display: inline-block;
+  padding: .55rem .85rem;
+  border: 1px solid currentColor;
+  border-radius: .25rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.case-request-path {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+  gap: .75rem;
+  list-style: none;
+  margin-block: 1.25rem;
+}
+.case-request-path li { border: 1px solid var(--clr-border); padding: .85rem; }
+.case-request-path span { display: block; margin-top: .25rem; }
